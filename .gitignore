@@ -1,0 +1,26 @@
+# Rust build artifacts
+/target
+**/*.rs.bk
+Cargo.lock.bak
+
+# Downloaded / bundled third-party binaries & SDKs
+/third_party/
+*.dll
+*.lib
+*.pdb
+*.exp
+*.ilk
+*.exe
+
+# Local configuration & secrets
+.env
+.env.*
+*.local.toml
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

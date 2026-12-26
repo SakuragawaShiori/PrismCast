@@ -1,0 +1,30 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/core",
+    "crates/net-probe",
+    "crates/capture",
+    "crates/codec",
+    "crates/audio",
+    "crates/transport",
+    "crates/render",
+    "apps/desktop",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+anyhow = "1.0"
+thiserror = "2.0"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+clap = { version = "4.5", features = ["derive"] }
+serde = { version = "1.0", features = ["derive"] }
+prismcast-core = { path = "crates/core" }
+prismcast-net-probe = { path = "crates/net-probe" }
+prismcast-capture = { path = "crates/capture" }
+prismcast-codec = { path = "crates/codec" }
+prismcast-render = { path = "crates/render" }
